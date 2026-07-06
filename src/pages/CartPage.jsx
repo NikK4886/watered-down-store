@@ -37,7 +37,12 @@ export default function CartPage({ navigate }) {
           <div className="cart-items" aria-label="Items in cart">
             {cart.map(({ product, quantity }) => (
               <article className="cart-item" key={product.id}>
-                <ImagePlaceholder label={product.name} />
+                <ImagePlaceholder
+                  src={product.image}
+                  alt={product.imageAlt}
+                  label={product.name}
+                  fit="contain"
+                />
                 <div className="cart-item__details">
                   <p className="product-meta">{product.category}</p>
                   <h2>{product.name}</h2>

@@ -2,6 +2,8 @@ import CategoryRail from '../components/CategoryRail';
 import ImagePlaceholder from '../components/ImagePlaceholder';
 import ProductCard from '../components/ProductCard';
 import { products } from '../data/products';
+import heroImage from '../assets/images/b10.webp';
+import campaignImage from '../assets/images/V.12.webp';
 
 export default function HomePage({ navigate }) {
   const featuredProducts = products.filter((product) => product.featured).slice(0, 4);
@@ -9,7 +11,15 @@ export default function HomePage({ navigate }) {
   return (
     <main>
       <section className="hero">
-        <ImagePlaceholder label="Athlete hero campaign" tall />
+        <ImagePlaceholder
+          src={heroImage}
+          alt="Two bright blue sports bottles used in the Watered Down hero campaign"
+          label="Watered Down hero campaign"
+          tall
+          fit="contain"
+          priority
+          objectPosition="78% center"
+        />
         <div className="hero-overlay content-shell">
           <p className="eyebrow eyebrow--light">THE NEXT REFILL STARTS HERE</p>
           <h1>HYDRATION.<br />WITHOUT THE DRAMA.</h1>
@@ -61,7 +71,13 @@ export default function HomePage({ navigate }) {
             Get the Deal
           </button>
         </div>
-        <ImagePlaceholder label="V.12 promotional campaign" tall />
+        <ImagePlaceholder
+          src={campaignImage}
+          alt="Large silver insulated bottle featured in the V.12 promotional campaign"
+          label="V.12 promotional campaign"
+          tall
+          fit="contain"
+        />
       </section>
 
       <section className="value-strip" aria-label="Store benefits">

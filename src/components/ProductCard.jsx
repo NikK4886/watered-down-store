@@ -8,7 +8,13 @@ export default function ProductCard({ product }) {
     <article className="product-card">
       <div className="product-card__image-wrap">
         {product.badge && <span className="product-badge">{product.badge}</span>}
-        <ImagePlaceholder label={product.name} tall />
+        <ImagePlaceholder
+          src={product.image}
+          alt={product.imageAlt}
+          label={product.name}
+          tall
+          fit="contain"
+        />
       </div>
       <div className="product-card__body">
         <p className="product-meta">

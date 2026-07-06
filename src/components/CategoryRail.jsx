@@ -22,7 +22,12 @@ export default function CategoryRail({ navigate }) {
             key={category.name}
             onClick={() => navigate(`/shop?category=${encodeURIComponent(category.name)}`)}
           >
-            <ImagePlaceholder label={category.name} />
+            <ImagePlaceholder
+              src={category.image}
+              alt={category.imageAlt}
+              label={category.name}
+              fit="cover"
+            />
             <span>
               <strong>{category.name}</strong>
               <small>{category.caption}</small>

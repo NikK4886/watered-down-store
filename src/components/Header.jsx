@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useStore } from '../context/StoreContext';
+import logoImage from '../assets/images/logo.png';
 
 export default function Header({ route, navigate }) {
   const { cartCount, searchQuery, setSearchQuery, showToast } = useStore();
@@ -31,7 +32,7 @@ export default function Header({ route, navigate }) {
     <header className="site-header">
       <div className="header-main content-shell">
         <button className="brand" type="button" onClick={() => navigate('/')}>
-          <span className="brand-mark">WD</span>
+          <img className="brand-logo" src={logoImage} alt="Watered Down bottle mascot logo" />
           <span>
             <strong>WATERED DOWN</strong>
             <small>HYDRATION DEVICES</small>
